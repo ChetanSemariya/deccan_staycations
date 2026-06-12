@@ -1,0 +1,438 @@
+[03-Mar-2025 11:54:52 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/aknoknqq/work.mobidudes.in/CH/Rie/app/Http/Controllers/API/DoctorController.php on line 190
+[03-Mar-2025 13:43:02 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/composer/platform_check.php on line 24
+[03-Mar-2025 13:43:11 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/composer/platform_check.php on line 24
+[05-Mar-2025 09:44:48 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:44:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:44:55 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:44:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:09 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:12 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:12 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:13 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:13 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:13 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:13 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:14 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:25 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:25 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:48 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:49 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:49 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:49 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:45:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:46:14 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:46:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:46:14 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:46:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:46:44 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:46:44 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:06 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:06 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:06 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:06 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:07 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:07 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:07 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:46 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:47 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:47 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:51 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:52 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:55 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:47:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:48:02 UTC] PHP Warning:  Undefined variable $middlware in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
+[05-Mar-2025 09:48:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prependtoGroup() on null in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php:19
+Stack trace:
+#0 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php(279): {closure}()
+#1 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1417): Illuminate\Foundation\Configuration\ApplicationBuilder->Illuminate\Foundation\Configuration\{closure}()
+#2 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1353): Illuminate\Container\Container->fireCallbackArray()
+#3 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(1339): Illuminate\Container\Container->fireAfterResolvingCallbacks()
+#4 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(837): Illuminate\Container\Container->fireResolvingCallbacks()
+#5 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1048): Illuminate\Container\Container->resolve()
+#6 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Container/Container.php(755): Illuminate\Foundation\Application->resolve()
+#7 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->make()
+#8 /home/aknoknqq/work.mobidudes.in/CH/Rie/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1188): Illuminate\Foundation\Application->make()
+#9 /home/aknoknqq/work.mobidudes.in/CH/Rie/index.php(17): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/aknoknqq/work.mobidudes.in/CH/Rie/bootstrap/app.php on line 19
